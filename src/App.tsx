@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import HomePage from './pages/HomePage';
-import QuizPage from './pages/QuizPage';
+import GiftingPage from './pages/GiftingPage';
+import BlogPage from './pages/BlogPage';
 import './index.css';
 
 function App() {
@@ -8,7 +9,8 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/quiz" element={<QuizPage />} />
+        <Route path="/gifting" element={<GiftingPage />} />
+        <Route path="/blog" element={<BlogPage />} />
       </Routes>
     </Router>
   );
